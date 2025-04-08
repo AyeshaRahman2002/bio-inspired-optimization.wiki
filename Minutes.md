@@ -1,7 +1,7 @@
 # **Team Meeting 1 – Benchmarking & Planning**
 
 **Date:** April 7, 2025  
-**Participants:** Ayesha Rahman & teammate
+**Participants:** Ayesha Rahman & James
 
 ## **Benchmark Functions**
 
