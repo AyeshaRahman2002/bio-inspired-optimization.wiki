@@ -51,6 +51,7 @@ Framework-wise, integrate real-world functions into the existing `evaluate()` in
 | Add benchmark functions (Rosenbrock, Ackley, etc.) | Import from existing math lib if needed |
 | Implement at least one more optimizer (e.g., LM or GD) | Use same main.pyformat |
 | Tidy MPA and finalize config values | Clean up if needed - Ayesha |
+| Tidy PSO and finalize config values | Clean up if needed - James |
 | Integrate any new evaluate functions | Keep consistent pipeline |
 | Decide on real-world dataset (optional) | Breast cancer, diabetes, etc. |
 
