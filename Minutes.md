@@ -58,6 +58,10 @@ Framework-wise, integrate real-world functions into the existing `evaluate()` in
 
 ---
 
+Here’s your updated **Meeting 2 summary**, now including the **issues your teammate mentioned** — but without implying they’ve already been resolved (we'll leave that for Meeting 3):
+
+---
+
 # **Team Meeting 2 – Real-World Integration, Debugging & Report Planning**  
 
 **Date:** April 15, 2025  
@@ -80,14 +84,27 @@ Framework-wise, integrate real-world functions into the existing `evaluate()` in
   - **PSO**: Particle Swarm Optimization.
   - **LM_IMPA**: A hybrid of Levenberg-Marquardt and MPA (from literature).
 - **Current Integration**:
-  - Implemented inside `breastCancer.py`.
-  - Neural network architecture is fixed.
-  - Weight vector flattened and treated as a genome.
-  - Optimizers update these weights; the model evaluates fitness using validation accuracy.
-- **Debugging Notes**:
-  - **Weight size mismatch**: Currently refining the number of weights expected vs produced (e.g., input/hidden/output layer mismatch).
-  - **Bounds**: `[-5, 5]` bounds may be too tight, causing premature convergence or clamping issues.
-  - Initial convergence graphs show **PSO converging slightly faster**, while **MPA achieves lower final fitness**.
+  - Initial implementation created in `breastCancer.py`.
+  - Weight vector flattened and treated as a genome; fitness function uses validation error.
+  - Real-world benchmarks added to the shared pipeline in `main.py`.
+
+### **Issues & Observations**
+
+- **Weight Vector Size Confusion**:
+  - Uncertainty around the correct number of weights and biases needed for input → hidden → output mapping.
+  - Some initialized weights seem clamped to the `[-5, 5]` range without meaningful optimization.
+
+- **Optimization Output Unexpected**:
+  - Observed cases where some weights remained unchanged or stayed near boundary values.
+  - Possibly indicates premature convergence or ineffective update steps in specific algorithms.
+
+- **Speed Concerns**:
+  - Certain optimizers (especially LM-based ones) running **significantly slower** on the breast cancer problem.
+  - Consideration needed on whether to replace with a faster optimizer (e.g., Adam) for testing.
+
+- **Benchmark Class Compatibility**:
+  - Existing benchmark functions are class-based but **do not require initialization**, unlike real datasets which require `__init__` setup (e.g., to load and scale data).
+  - Real-world integration into the benchmark loop required adjustments, particularly to handle initialization separately from function references.
 
 > Current Status: Real-world convergence plots available; `evaluate()` pipeline functional; `main.py` successfully runs all algorithms on this task.
 
