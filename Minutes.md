@@ -214,12 +214,12 @@ Here’s your updated **Meeting 2 summary**, now including the **issues your tea
 
 | Task | Responsibility | Deadline |
 |------|----------------|----------|
-| Finalize Baseline real-world integration (MPA/PSO/LM_IMPA) | James | April 18 |
-| Work on baseline real-world integration (MPA/PSO/LM_IMPA) | Ayesha | April 24 |
-| Fix weight size bug | Both | April 24 |
-| Begin draft write-up | Ayesha | April 18–23 |
-| Expand/write during Ayesha’s break | James | April 24–28 |
-| Finalize & polish report | Both | April 29 – May 4 |
+| Integrate real-world classification (Breast Cancer) into framework | James | April 18 |
+| Refine and test real-world integration (debug bounds, weight shapes) | Ayesha | April 24 |
+| Investigate weight size bug and bounds issues | Both | April 24 |
+| Begin draft write-up (Intro, Methodology, Benchmarks) | Ayesha | April 18–23 |
+| Continue write-up (Real-world section, draft results) | James | April 24–28 |
+| Finalize report: polish, format, appendices | Both | April 29 – May 4 |
 | Prepare slides & practice presentation | Both | May 1–12 |
 | **Submit Final Report** | – | **May 6** |
 | **Presentation** | – | **May 12** |
