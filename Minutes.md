@@ -226,10 +226,6 @@ Here’s your updated **Meeting 2 summary**, now including the **issues your tea
 
 ---
 
-Here's the structured meeting minutes for your transcript in the format you requested:
-
----
-
 # **Team Meeting 3 – Final Refinements, Graph Edits & Work Division**  
 
 **Date:** April 29, 2025  
