@@ -55,11 +55,6 @@ Framework-wise, integrate real-world functions into the existing `evaluate()` in
 | Integrate any new evaluate functions | Keep consistent pipeline |
 | Decide on real-world dataset (optional) | Breast cancer, diabetes, etc. |
 
-
----
-
-Here’s your updated **Meeting 2 summary**, now including the **issues your teammate mentioned** — but without implying they’ve already been resolved (we'll leave that for Meeting 3):
-
 ---
 
 # **Team Meeting 2 – Real-World Integration, Debugging & Report Planning**  
