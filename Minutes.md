@@ -225,3 +225,69 @@ Here’s your updated **Meeting 2 summary**, now including the **issues your tea
 | **Presentation** | – | **May 12** |
 
 ---
+
+Here's the structured meeting minutes for your transcript in the format you requested:
+
+---
+
+# **Team Meeting 3 – Final Refinements, Graph Edits & Work Division**  
+
+**Date:** April 29, 2025  
+
+## **Discussion Overview**
+
+### **1. Graph Quality & Accessibility**
+
+- Team discussed issues with **graph clarity**, especially colors being hard to distinguish (e.g., blue vs purple, orange vs green).
+- Agreed on **standardizing color usage** and **adding line types** (e.g., dashed for Adam) to improve accessibility and consistency across graphs.
+- Decided to include a **unified legend or annotation guide** in the appendix explaining color/line mappings.
+
+### **2. Graph/Table Strategy for Report**
+
+- **Proposal**: Keep critical visuals like the breast cancer classification graph and maybe merge graphs to save space.
+- **Appendix Strategy**: Full visualizations (non-core graphs) to be moved to an appendix; core insights kept in main report body.
+- Discussed **balancing space efficiency with readability**; agreed visuals convey trends faster but take more room.
+
+### **3. Report Structure & Deadline Planning**
+
+- Report due **May 6**, presentation due **May 12**.
+- Agreement to **finalize report by May 3–4**, then shift focus to slides.
+- Report length must be reduced to **≤ 10 pages**. Plan:
+  - Cut/merge benchmarking results.
+  - Reduce repetition in discussion/conclusion.
+  - Optimize visual layouts.
+
+### **4. Task Delegation**
+
+| Task | Assigned To |
+|------|-------------|
+| **Graph color fixes, formatting** | James |
+| **Exploring additions to experiments** (e.g., complex datasets or new evaluation context) | Ayesha |
+| **Final proofreading, cleanup of evaluation section** | Both |
+
+### **5. Expansion Ideas (Optional)**
+
+- **More complex classification**: Try datasets beyond breast cancer (e.g., CIFAR, multi-class datasets).
+- **Multi-objective optimization**: E.g., minimizing NN size + maximizing performance.
+- **Alternative real-world tasks**: Sorting via evolutionary fitness, exploring robotics-inspired algorithms.
+- Agreed: **Only pursue these if time permits**, as current results are strong and report is nearly complete.
+
+## **Next Steps & Timeline**
+
+| Task | Responsibility | Deadline |
+|------|----------------|----------|
+| Fix graph colors + line styles for accessibility | James | May 1 |
+| Investigate extensions (e.g., additional dataset or task) | Ayesha | May 2 |
+| Final cleanup of report & page limit reduction | Both | May 3–4 |
+| Begin presentation slides | Both | May 4–6 |
+| **Submit Final Report** | – | **May 6** |
+| **Presentation** | – | **May 12** |
+
+## **Key Outcomes**
+
+- Graph clarity and accessibility prioritized.
+- Core results will remain visual; others may be moved to tables or appendix.
+- Extra complexity (e.g., more algorithms or tasks) not mandatory unless beneficial.
+- Workload fairly split with clear goals for final week before submission.
+
+--- 
