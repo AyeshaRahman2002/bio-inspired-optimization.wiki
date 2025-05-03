@@ -282,3 +282,23 @@ Framework-wise, integrate real-world functions into the existing `evaluate()` in
 - Workload fairly split with clear goals for final week before submission.
 
 --- 
+
+# **Team Meeting 4 – Final Refinements, Graph Edits & Work Division**  
+
+**Date:** May 3, 2025  
+
+### Tasks Done
+
+| **Task**               | **Person(s) Responsible** |
+| ---------------------- | ------------------------- |
+| Final report completed | Both |
+| README finalized       | James |
+
+### To-Do
+
+| **Task**                   | **Details / Assigned To**  |
+| -------------------------- | -------------------------- |
+| Start presentation design        | Initial planning completed |
+| Report and code submission | Ayesha                     |
+| **Poster Deadline**        | **12 May**                 |
+
